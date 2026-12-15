@@ -4,8 +4,8 @@
   "codeowners": [],
   "config_flow": true,
   "dependencies": ["bluetooth_adapters"],
-  "documentation": "https://github.com/",
-  "issue_tracker": "https://github.com/",
+  "documentation": "https://github.com/ElipapageiDev/ha-trick-led",
+  "issue_tracker": "https://github.com/ElipapageiDev/ha-trick-led",
   "bluetooth": [
     { "local_name": "Trick-*", "connectable": true }
   ],
